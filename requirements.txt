@@ -1,0 +1,5 @@
+openai-whisper
+librosa
+moviepy
+numpy
+soundfile
